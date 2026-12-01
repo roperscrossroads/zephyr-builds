@@ -14,7 +14,7 @@ manifest:
   projects:
     - name: zephyr
       remote: zephyrproject-rtos
-      revision: add26c03d61f469481fefca6256da82a3aff831a  # bot-bumped: main tip
+      revision: 9146f5a92f7b111feed863ff61762331806f378b  # bot-bumped: main tip
       clone-depth: 1
       import:
         name-allowlist:
